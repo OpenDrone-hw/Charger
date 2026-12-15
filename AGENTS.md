@@ -8,6 +8,8 @@ questions are in [README.md](README.md). They are targets, not
 specifications; do not restate them here and do not describe either board as
 designed, tested or released.
 
+Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
+
 ## Repo
 
 | | |
