@@ -4,7 +4,7 @@ Distributed USB-C charging system for FPV packs: a headless charger node per
 pack and a manager hub, sharing one charge, sense and balance core. No
 schematic or layout exists: `hardware/` holds only the pinned `KiCad-Library`
 submodule. Product intent, targets, constraints, prior art and the open design
-questions are in [README.md](README.md). They are targets, not
+questions are issues [#34](https://github.com/OpenDrone-hw/Charger/issues/34) (bus), [#35](https://github.com/OpenDrone-hw/Charger/issues/35) (power budget) and [#29](https://github.com/OpenDrone-hw/Charger/issues/29) (safety). They are targets, not
 specifications; do not restate them here and do not describe either board as
 designed, tested or released.
 
@@ -28,6 +28,6 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 
 ## By task
 
-- Start the design: only on request, and after the README "Design questions" on bus, power budget and safety are answered. Create the KiCad project from hardware-template in `hardware/`.
+- Start the design: only on request, and after issues [#34](https://github.com/OpenDrone-hw/Charger/issues/34) (bus), [#35](https://github.com/OpenDrone-hw/Charger/issues/35) (power budget) and [#29](https://github.com/OpenDrone-hw/Charger/issues/29) (safety) are answered. Create the KiCad project from hardware-template in `hardware/`.
 - Update the shared library: `git submodule update --remote hardware/KiCad-Library`, commit as its own reviewed change; run DRC once a board exists.
 - Look at the earlier schematic pass: `git show pre-reset-2026-08-13 --stat`; read it as history, never continue from it.
