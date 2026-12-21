@@ -3,8 +3,8 @@
 A distributed USB-C charging system for FPV battery packs. Two boards sharing
 one charge, sense and balance core: a headless **charger node** that lives with
 the pack, and a **manager** hub with a display and an encoder that drives
-several nodes. No design exists yet; this page is the specification. If you
-want to design it, say so on [Discord](https://discord.gg/v3sWmTcx3R).
+several nodes. If you want to design it, say so on
+[Discord](https://discord.gg/v3sWmTcx3R).
 
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/Charger.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/v3sWmTcx3R)
@@ -43,37 +43,17 @@ Targets, not measurements. The site imports this table once a board exists.
 
 ## Prior art
 
-An earlier schematic pass (BQ25758 core, TLA2528 cell ADC, TCA9554A driving
-per-cell bleed FETs, ESP32 modules for ESP-NOW between manager and nodes) was
-reviewed as not functional and removed from `main` on 2026-08-13. It is
-reference for the thinking, not a design to continue from: tag
-`pre-reset-2026-08-13`.
+An earlier, non-functional schematic pass (BQ25758, TLA2528, TCA9554A bleed
+FETs, ESP-NOW): tag `pre-reset-2026-08-13`, reference only.
 
-## Design questions
-
-Open questions for the design:
-
-- How the manager and nodes talk: wired bus, and which one? This decides
-  the connector and half the enclosure. The earlier pass assumed ESP-NOW.
-- Power budget: how is a fixed USB-C PD budget divided across nodes that
-  each want it, and who decides?
-- Cell count split: the node is 2S-6S and the manager 2S-8S. Is that split
-  right, or should they match?
-- Safety: what happens on a pack fault, a thermal event, or a disconnect
-  mid-charge. This is the only product in the line that can start a fire on
-  purpose.
-- Enclosure: mechanical is as much of this product as the PCB.
-
-## In the line
-
-What pairs with what, and what is available:
-[opendrone.be](https://opendrone.be).
+Open questions: [GitHub issues](https://github.com/OpenDrone-hw/Charger/issues).
 
 ## Contributing
 
 KiCad files cannot be merged, so say what you intend to change before you do,
 on [Discord](https://discord.gg/v3sWmTcx3R). How everything works:
-[CONTRIBUTING.md](CONTRIBUTING.md).
+[CONTRIBUTING.md](CONTRIBUTING.md). What pairs with what:
+[opendrone.be](https://opendrone.be).
 
 ## License
 
