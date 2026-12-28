@@ -27,7 +27,7 @@ Targets, not measurements. The site imports this table once a board exists.
 |---|---|
 | Charger node | Headless, 2S to 6S, one per pack |
 | Manager | 2S to 8S, display and encoder, drives several nodes |
-| Input | USB-C PD |
+| Input | USB-C PD on both boards; the manager may add other inputs |
 | Charge controller | TI BQ25758 buck-boost, or a justified alternative |
 | Balancing | Per cell |
 | Chemistries | LiPo, LiHV, Li-ion, LiFe |
