@@ -27,24 +27,10 @@ Targets, not measurements. The site imports this table once a board exists.
 |---|---|
 | Charger node | Headless, 2S to 6S, one per pack |
 | Manager | 2S to 8S, display and encoder, drives several nodes |
-| Input | USB-C PD |
+| Input | USB-C PD on both boards; the manager may add other inputs |
 | Charge controller | TI BQ25758 buck-boost, or a justified alternative |
 | Balancing | Per cell |
 | Chemistries | LiPo, LiHV, Li-ion, LiFe |
-
-## Constraints
-
-- Two boards, one shared charge, sense and balance core.
-- USB-C PD input on both boards; the manager may add other inputs.
-- Assembly house chosen per release. LCSC basic parts preferred. Fab-ready manufacturing files are kept in a private Incutec production repository and are not published.
-- Project-local KiCad libraries only, on the org template.
-- Safety first: pack fault, thermal event and mid-charge disconnect are
-  designed before the UI is.
-
-## Prior art
-
-An earlier, non-functional schematic pass (BQ25758, TLA2528, TCA9554A bleed
-FETs, ESP-NOW): tag `pre-reset-2026-08-13`, reference only.
 
 Open questions: [GitHub issues](https://github.com/OpenDrone-hw/Charger/issues).
 
@@ -52,8 +38,7 @@ Open questions: [GitHub issues](https://github.com/OpenDrone-hw/Charger/issues).
 
 KiCad files cannot be merged, so say what you intend to change before you do,
 on [Discord](https://discord.gg/v3sWmTcx3R). How everything works:
-[CONTRIBUTING.md](CONTRIBUTING.md). What pairs with what:
-[opendrone.be](https://opendrone.be).
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
