@@ -3,6 +3,7 @@
 Distributed USB-C charging system for FPV packs: a headless charger node per
 pack and a manager hub, sharing one charge, sense and balance core. Open
 questions: [GitHub issues](https://github.com/OpenDrone-hw/Charger/issues).
+Safety requirements: [#29](https://github.com/OpenDrone-hw/Charger/issues/29).
 
 ## Repo
 
